@@ -8,7 +8,19 @@ From 2005 to 2023, I was a Professor in the Department of Government at The Univ
 
 My research focuses on modern warfare and technology, terrorism and counterterrorism, political extremism, and geostrategy. I hold a Ph.D. in Political Science from the University of Haifa.
 
-Academic website: [pedahzur.github.io/A.M.Pedahzur](https://pedahzur.github.io/A.M.Pedahzur/)
+## Research tools and teaching
+
+[Research with AI](https://pedahzur.github.io/) brings together the methods I use in historical research. The projects below follow a study from the initial question to the evaluation of evidence.
+
+| Research task | Project |
+| --- | --- |
+| Frame a qualitative research question | [From Question to Evidence](https://github.com/pedahzur/from-question-to-evidence) |
+| Search digitized newspapers and archives | [Agent-Assisted Archive Research](https://github.com/pedahzur/agent-assisted-archive-research) |
+| Match names across languages and sources | [Historical Entity Tracker](https://github.com/pedahzur/historical-entity-tracker) |
+| Trace claims back to sources | [Historical Evidence Chain](https://github.com/pedahzur/historical-evidence-chain) |
+| Explore patterns in tabular data | [Pattern detection in R](https://github.com/pedahzur/Quantitative_pattern_recog) |
+
+**Teaching** · [Reading the Past](https://github.com/pedahzur/reading-the-past) · [Israeli Elections](https://github.com/pedahzur/elections) · [Mistaarvim](https://github.com/pedahzur/mistaarvim-course)
 
 ## Books
 
