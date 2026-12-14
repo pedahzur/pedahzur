@@ -33,11 +33,11 @@ My research focuses on modern warfare and technology, terrorism and counterterro
 
 ## Teaching
 
-| Course material | Repository | Language |
-| --- | --- | --- |
-| A research workshop on the Great Arab Revolt, conducted with AI | [Reading the Past](https://github.com/pedahzur/reading-the-past) | Hebrew |
-| Election and polling data for research and teaching | [Israeli Elections](https://github.com/pedahzur/elections) | English |
-| An undergraduate course on undercover units | [Mista'arvim](https://github.com/pedahzur/mistaarvim-course) | Hebrew |
+| Course material | Repository |
+| --- | --- |
+| A research workshop on the Great Arab Revolt, conducted with AI (in Hebrew) | [Reading the Past](https://github.com/pedahzur/reading-the-past) |
+| Election and polling data for research and teaching | [Israeli Elections](https://github.com/pedahzur/elections) |
+| An undergraduate course on undercover units (in Hebrew) | [Mista'arvim](https://github.com/pedahzur/mistaarvim-course) |
 
 ## Books
 
