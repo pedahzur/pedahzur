@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Ami Pedahzur. Professor and Chair, Middle Eastern and Islamic Studies, University of Haifa.">
+<defs><clipPath id="c"><rect x="0.5" y="0.5" width="1199" height="259" rx="14"/></clipPath>
+<linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#12161c"/><stop offset="1" stop-color="#12161c" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="260" fill="#12161c"/>
+<circle cx="1010" cy="130" r="38" fill="none" stroke="#343c49" stroke-width="1"/><circle cx="1010" cy="130" r="76" fill="none" stroke="#343c49" stroke-width="1"/><circle cx="1010" cy="130" r="114" fill="none" stroke="#343c49" stroke-width="1"/><circle cx="1010" cy="130" r="152" fill="none" stroke="#343c49" stroke-width="1"/><circle cx="1010" cy="130" r="190" fill="none" stroke="#343c49" stroke-width="1"/><line x1="810.0" y1="130.0" x2="1210.0" y2="130.0" stroke="#343c49" stroke-width="1"/><line x1="836.8" y1="30.0" x2="1183.2" y2="230.0" stroke="#343c49" stroke-width="1"/><line x1="910.0" y1="-43.2" x2="1110.0" y2="303.2" stroke="#343c49" stroke-width="1"/><line x1="1010.0" y1="-70.0" x2="1010.0" y2="330.0" stroke="#343c49" stroke-width="1"/><line x1="1110.0" y1="-43.2" x2="910.0" y2="303.2" stroke="#343c49" stroke-width="1"/><line x1="1183.2" y1="30.0" x2="836.8" y2="230.0" stroke="#343c49" stroke-width="1"/>
+<rect x="700" y="0" width="220" height="260" fill="url(#f)"/>
+<circle cx="1010" cy="130" r="5" fill="#e38d5f"/>
+<circle cx="1010" cy="130" r="11" fill="none" stroke="#e38d5f" stroke-width="1.5"/>
+<text x="1030" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5" fill="#aab2bf">HAIFA</text>
+<text x="1030" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#aab2bf">32.76 N  35.02 E</text>
+<rect x="64" y="62" width="44" height="3" fill="#e38d5f"/>
+<text x="64" y="132" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="58" fill="#eef0f3">Ami Pedahzur</text>
+<text x="64" y="174" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#aab2bf">Professor and Chair, Middle Eastern and Islamic Studies</text>
+<text x="64" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#aab2bf">University of Haifa</text>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#232a34"/>
+</svg>
